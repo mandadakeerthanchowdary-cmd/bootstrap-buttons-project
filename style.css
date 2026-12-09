@@ -1,0 +1,12 @@
+body {
+  background: #f4f7fb;
+  color: #202938;
+}
+
+.demo-panel {
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 14px rgba(25, 45, 75, 0.05);
+}
